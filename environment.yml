@@ -1,0 +1,10 @@
+name: ood-rl-mini
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy==2.5.4
+      - swig
+      - gymnasium[box2d]==1.4.0
